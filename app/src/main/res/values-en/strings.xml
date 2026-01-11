@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">VecinoSeguro</string>
+
+    <string name="login_titulo">Welcome</string>
+    <string name="login_subtitulo">Enter your details to continue</string>
+
+    <string name="login_label_nombre">Full Name</string>
+    <string name="login_hint">Ex: John Doe</string>
+
+    <string name="login_label_direccion">Address / Reference</string>
+    <string name="hint_direccion">Ex: Blue House</string>
+
+    <string name="login_label_email">Email</string>
+    <string name="hint_email">ex: user@gmail.com</string>
+
+    <string name="login_label_codigo">Invitation Code</string>
+    <string name="hint_codigo">Ex: NEIGHBOR-2026</string>
+
+    <string name="btn_pedir_codigo">Don\'t have a code? Request here</string>
+    <string name="btn_ingresar">LOGIN</string>
+
+    <string name="email_admin">projeanz@gmail.com</string>
+
+    <string name="copyright">℗ All rights reserved.</string>
+    <string name="version">v1.0 - NeuraTech Projects</string>
+    <string name="error_campos">Please complete all fields</string>
+
+    <string name="btn_cerrar_sesion">Log Out</string>
+    <string name="estado_sistema">System Online</string>
+    <string name="titulo_alertas">Latest Alerts:</string>
+
+    <string name="btn_medico">MEDICAL</string>
+    <string name="btn_robo">THEFT</string>
+    <string name="btn_incendio">FIRE</string>
+
+    <string name="dialogo_titulo">Log Out</string>
+    <string name="dialogo_mensaje">Are you sure you want to exit?</string>
+    <string name="dialogo_si">YES, EXIT</string>
+    <string name="dialogo_no">CANCEL</string>
+
+    <string name="btn_sobre_nosotros">About Us</string>
+    <string name="titulo_sobre_nosotros">About VecinoSeguro</string>
+    <string name="descripcion_app">VecinoSeguro is a community initiative designed to strengthen the security of our neighborhood. \n\nThis tool allows reporting emergencies in real-time, alerting all connected neighbors to act quickly in situations involving theft, medical emergencies, or fires.</string>
+    <string name="objetivo_app">Our goal is to create a mutual support network where technology serves as a bridge to protect one another.</string>
+</resources>

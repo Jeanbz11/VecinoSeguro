@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="azul_principal">#0056B3</color>     <color name="azul_oscuro">#0F2027</color>        <color name="azul_acento">#2C5364</color>        <color name="rojo_alerta">#D32F2F</color>
+    <color name="naranja_incendio">#FF6F00</color>
+    <color name="azul_medico">#1E88E5</color>
+</resources>

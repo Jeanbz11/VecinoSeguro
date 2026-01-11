@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:background="@drawable/fondo_gradiente">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/fondo_caja_blanca"
+        android:elevation="10dp"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtSobreNosotros"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:padding="5dp"
+            android:text="@string/btn_sobre_nosotros"
+            android:textColor="#0056B3"
+            android:textSize="13sp"
+            android:textStyle="bold|italic" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/logo_vecino"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/login_titulo"
+                android:textColor="#333333"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/login_label_nombre"
+                android:textStyle="bold"
+                android:textColor="#555555"/>
+            <EditText
+                android:id="@+id/txtNombreUsuario"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:hint="@string/login_hint"
+                android:background="@android:drawable/editbox_background"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/login_label_direccion"
+                android:textStyle="bold"
+                android:textColor="#555555"/>
+            <EditText
+                android:id="@+id/edtDireccion"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:hint="@string/hint_direccion"
+                android:inputType="textPostalAddress"
+                android:background="@android:drawable/editbox_background"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/login_label_email"
+                android:textStyle="bold"
+                android:textColor="#555555"/>
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:hint="@string/hint_email"
+                android:inputType="textEmailAddress"
+                android:background="@android:drawable/editbox_background"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/login_label_codigo"
+                android:textStyle="bold"
+                android:textColor="#D32F2F"/>
+            <EditText
+                android:id="@+id/edtCodigo"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:hint="@string/hint_codigo"
+                android:inputType="textCapCharacters"
+                android:background="@android:drawable/editbox_background"
+                android:paddingStart="10dp"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/txtPedirCodigo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_pedir_codigo"
+                android:textColor="#0056B3"
+                android:textSize="12sp"
+                android:textStyle="italic"
+                android:layout_gravity="end"
+                android:padding="5dp"
+                android:layout_marginBottom="15dp"/>
+
+            <Button
+                android:id="@+id/btnIngresar"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="@string/btn_ingresar"
+                android:textSize="16sp"
+                android:backgroundTint="#0056B3"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/copyright"
+        android:textColor="#80FFFFFF"
+        android:textSize="12sp" />
+
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mi Perfil"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="30dp"/>
+
+    <ImageView
+        android:id="@+id/imgPerfil"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@drawable/logo_vecino"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"
+        android:background="@android:color/darker_gray" />
+
+    <Button
+        android:id="@+id/btnElegirFoto"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cambiar foto de perfil"
+        android:textColor="#0056B3"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/edtPerfilNombre"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Tu nombre"
+        android:inputType="textPersonName"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="15dp"
+        android:paddingStart="10dp"/>
+
+    <EditText
+        android:id="@+id/edtPerfilDireccion"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Tu dirección"
+        android:inputType="textPostalAddress"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="30dp"
+        android:paddingStart="10dp"/>
+
+    <Button
+        android:id="@+id/btnGuardarPerfil"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="GUARDAR CAMBIOS"
+        android:backgroundTint="#28A745"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "520748397768",
+    "firebase_url": "https://vecinoseguro-app-default-rtdb.firebaseio.com",
+    "project_id": "vecinoseguro-app",
+    "storage_bucket": "vecinoseguro-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520748397768:android:449ace651e6c797dd2a1fd",
+        "android_client_info": {
+          "package_name": "com.example.vecinoseguro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIYaOZDfu_x2EnLWt_F4IBJ4AsocogGPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

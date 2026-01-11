@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">VecinoSeguro</string>
+
+    <string name="login_titulo">Bienvenido a VecinoSeguro</string>
+    <string name="login_subtitulo">Ingresa tus datos para continuar</string>
+
+    <string name="login_label_nombre">Nombre Completo</string>
+    <string name="login_hint">Ej: Jean Pierre</string>
+
+    <string name="login_label_direccion">Dirección / Referencia</string>
+    <string name="hint_direccion">Ej: Mz F Casa 12</string>
+
+    <string name="login_label_email">Correo Electrónico</string>
+    <string name="hint_email">ejemplo@gmail.com</string>
+
+    <string name="login_label_codigo">Código de Invitación</string>
+    <string name="hint_codigo">Ej: VECINO-2026</string>
+
+    <string name="btn_pedir_codigo">¿No tienes código? Solicítalo aquí</string>
+    <string name="btn_ingresar">INGRESAR</string>
+
+    <string name="email_admin">projeanz@gmail.com</string>
+
+    <string name="copyright">℗ Derechos reservados a los autores.</string>
+    <string name="version">v1.0 - NeuraTech Projects</string>
+    <string name="error_campos">Por favor completa todos los campos</string>
+
+    <string name="btn_cerrar_sesion">Cerrar Sesión</string>
+    <string name="estado_sistema">Sistema VecinoSeguro</string>
+    <string name="titulo_alertas">Últimas Alertas:</string>
+
+    <string name="btn_medico">MÉDICO</string>
+    <string name="btn_robo">ROBO</string>
+    <string name="btn_incendio">INCENDIO</string>
+
+    <string name="dialogo_titulo">Cerrar Sesión</string>
+    <string name="dialogo_mensaje">¿Estás seguro de que deseas salir?</string>
+    <string name="dialogo_si">SÍ, SALIR</string>
+    <string name="dialogo_no">CANCELAR</string>
+
+    <string name="btn_sobre_nosotros">Sobre Nosotros</string>
+    <string name="titulo_sobre_nosotros">Acerca de VecinoSeguro</string>
+    <string name="descripcion_app">VecinoSeguro es una iniciativa comunitaria diseñada para fortalecer la seguridad de nuestro barrio. \n\nEsta herramienta permite reportar emergencias en tiempo real, alertando a todos los vecinos conectados para actuar con rapidez ante situaciones de robo, emergencias médicas o incendios.</string>
+    <string name="objetivo_app">Nuestro objetivo es crear una red de apoyo mutuo donde la tecnología sirva como puente para protegernos unos a otros.</string>
+</resources>
