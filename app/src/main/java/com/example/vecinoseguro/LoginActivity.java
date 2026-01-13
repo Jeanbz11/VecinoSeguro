@@ -18,10 +18,10 @@ public class LoginActivity extends AppCompatActivity {
     TextView txtPedirCodigo;
     Button btnIngresar;
 
-    // EL CÓDIGO MAESTRO (Asegúrate que sea el mismo que pusiste en el Script)
+
     String CODIGO_SECRETO = "VECINO2026";
 
-    // TU URL DE GOOGLE SCRIPT
+    // COLOCAMOS EL URL DE GOOGLE SCRIPT
     String URL_SCRIPT = "https://script.google.com/macros/s/AKfycbwNRG75HdNRhHopPOW6ablJCkpE2Of7spnCUJG2axRJUdRtZkd13SbetibR5Wk8IpfE9A/exec";
 
     @Override
@@ -29,7 +29,7 @@ public class LoginActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
 
-        //Sobre nosotros
+        //Sobre nosotros EN LA PANTALLA DEL LOGIN
         TextView btnSobreNosotros = findViewById(R.id.txtSobreNosotros);
 
         btnSobreNosotros.setOnClickListener(v -> {
@@ -54,7 +54,7 @@ public class LoginActivity extends AppCompatActivity {
             return;
         }
 
-        // --- BOTÓN INGRESAR ---
+        // IMPLEMENTAMOS EL BOTON DE INGRESAR
         btnIngresar.setOnClickListener(v -> {
             String nombre = edtNombre.getText().toString().trim();
             String direccion = edtDireccion.getText().toString().trim();
@@ -72,7 +72,6 @@ public class LoginActivity extends AppCompatActivity {
             }
         });
 
-        // --- BOTÓN SOLICITAR CÓDIGO AUTOMÁTICO ---
         txtPedirCodigo.setOnClickListener(v -> {
             String nombre = edtNombre.getText().toString().trim();
             String correo = edtEmail.getText().toString().trim();
@@ -84,10 +83,9 @@ public class LoginActivity extends AppCompatActivity {
 
             Toast.makeText(this, "Solicitando código...", Toast.LENGTH_SHORT).show();
 
-            // Ejecutamos la petición en segundo plano
+
             new Thread(() -> {
                 try {
-                    // Preparamos la URL con los parámetros
                     String urlFinal = URL_SCRIPT + "?nombre=" + Uri.encode(nombre) + "&correo=" + Uri.encode(correo);
 
                     URL url = new URL(urlFinal);

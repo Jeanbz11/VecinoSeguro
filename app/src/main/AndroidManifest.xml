@@ -19,7 +19,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.VecinoSeguro">
 
-        //Nuevo
+
         <activity android:name=".PerfilActivity" />
 
         <activity

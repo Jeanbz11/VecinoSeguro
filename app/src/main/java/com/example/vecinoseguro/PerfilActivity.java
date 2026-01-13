@@ -82,7 +82,7 @@ public class PerfilActivity extends AppCompatActivity {
         if (requestCode == 100 && resultCode == RESULT_OK && data != null) {
             Uri imageUri = data.getData();
 
-            // TRUCO: Pedir permiso permanente para que la foto no se borre al reiniciar el cel
+            // edir permiso permanente para que la foto no se borre al reiniciar el cel
             final int takeFlags = data.getFlags() & Intent.FLAG_GRANT_READ_URI_PERMISSION;
             try {
                 getContentResolver().takePersistableUriPermission(imageUri, takeFlags);
@@ -90,10 +90,8 @@ public class PerfilActivity extends AppCompatActivity {
                 e.printStackTrace();
             }
 
-            // Mostrar con Glide
             Glide.with(this).load(imageUri).circleCrop().into(imgPerfil);
 
-            // Guardar en SharedPreferences
             SharedPreferences prefs = getSharedPreferences("MisPreferencias", MODE_PRIVATE);
             prefs.edit().putString("foto_perfil", imageUri.toString()).apply();
 

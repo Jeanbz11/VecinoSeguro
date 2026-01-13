@@ -52,7 +52,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // --- INICIAR SERVICIO ---
+
         Intent intentRadio = new Intent(this, ServicioAlertas.class);
         startService(intentRadio);
 
@@ -74,15 +74,14 @@ public class MainActivity extends AppCompatActivity {
         mDatabase = FirebaseDatabase.getInstance().getReference();
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this);
 
-        // --- BOTÓN IR A PERFIL (NUEVO) ---
-        // Asegúrate de agregar un botón con ID btnPerfil en tu layout activity_main.xml
+
         Button btnPerfil = findViewById(R.id.btnPerfil);
         btnPerfil.setOnClickListener(v -> {
             Intent i = new Intent(MainActivity.this, PerfilActivity.class);
             startActivity(i);
         });
 
-        // --- BOTÓN CERRAR SESIÓN ---
+        // BOTÓN CERRAR SESIÓN
         Button btnSalir = findViewById(R.id.btnCerrarSesion);
         btnSalir.setOnClickListener(v -> {
             SharedPreferences prefs = getSharedPreferences("MisPreferencias", MODE_PRIVATE);
@@ -92,7 +91,6 @@ public class MainActivity extends AppCompatActivity {
             finish();
         });
 
-        // ... (Resto de tus botones WhatsApp y Emergencia se mantienen igual) ...
         btnWhatsApp = findViewById(R.id.btnWhatsApp);
         btnWhatsApp.setOnClickListener(v -> {
             String url = "https://chat.whatsapp.com/FDKRrKcMt6II97BSa2vGHp";
@@ -124,8 +122,6 @@ public class MainActivity extends AppCompatActivity {
             public void onCancelled(@NonNull DatabaseError error) { }
         });
     }
-
-    // ... (Tus otros métodos obtenerUbicacion y enviarAlerta se mantienen igual) ...
     private void obtenerUbicacionYEnviar(String tipo) {
         if (ActivityCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
             ActivityCompat.requestPermissions(this, new String[]{Manifest.permission.ACCESS_FINE_LOCATION}, 100);

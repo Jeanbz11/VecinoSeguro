@@ -28,7 +28,7 @@ public class ServicioAlertas extends Service {
     @Override
     public void onCreate() {
         super.onCreate();
-        // Conectamos a la base de datos
+        // CONTACTO PARA LA BASE DE DATOS
         referencia = FirebaseDatabase.getInstance().getReference("Alertas");
     }
 
@@ -38,10 +38,7 @@ public class ServicioAlertas extends Service {
             oyente = referencia.addValueEventListener(new ValueEventListener() {
                 @Override
                 public void onDataChange(@NonNull DataSnapshot snapshot) {
-                    // Solo notificamos si hay datos
                     if (snapshot.exists()) {
-                        // TRUCO: Notificamos con un ID único basado en la hora
-                        // para que siempre suene como nueva
                         mostrarNotificacion("¡ALERTA VECINAL!", "Se ha reportado una emergencia.");
                     }
                 }
@@ -68,7 +65,6 @@ public class ServicioAlertas extends Service {
     }
 
     private void mostrarNotificacion(String titulo, String mensaje) {
-        // CAMBIAMOS EL NOMBRE DEL CANAL PARA FORZAR EL "POP-UP"
         String canalId = "canal_vecino_v3_urgente";
         NotificationManager manager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
         Uri sonido = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION);
@@ -76,10 +72,9 @@ public class ServicioAlertas extends Service {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             NotificationChannel canal = new NotificationChannel(canalId, "Alertas Urgentes", NotificationManager.IMPORTANCE_HIGH);
 
-            // Configuración agresiva para que suene sí o sí
             canal.setDescription("Notificaciones de emergencia");
             canal.enableVibration(true);
-            canal.setVibrationPattern(new long[]{0, 500, 200, 500}); // VIBRACIÓN: Brrr... Brrr...
+            canal.setVibrationPattern(new long[]{0, 500, 200, 500});
 
             AudioAttributes audioAttributes = new AudioAttributes.Builder()
                     .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
@@ -95,12 +90,11 @@ public class ServicioAlertas extends Service {
                 .setContentTitle(titulo)
                 .setContentText(mensaje)
                 .setSound(sonido)
-                .setVibrate(new long[]{0, 500, 200, 500}) // Vibración también aquí por si acaso
-                .setPriority(NotificationCompat.PRIORITY_MAX) // PRIORIDAD MÁXIMA
+                .setVibrate(new long[]{0, 500, 200, 500})
+                .setPriority(NotificationCompat.PRIORITY_MAX)
                 .setDefaults(NotificationCompat.DEFAULT_ALL)
                 .setAutoCancel(true);
 
-        // AQUÍ ESTABA EL ERROR: Usamos la hora actual como ID para que sea único
         int idUnico = (int) System.currentTimeMillis();
         manager.notify(idUnico, builder.build());
     }

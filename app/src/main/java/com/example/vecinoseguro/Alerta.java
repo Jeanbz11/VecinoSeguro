@@ -1,5 +1,4 @@
-package com.example.vecinoseguro; // <--- REVISA TU PAQUETE
-
+package com.example.vecinoseguro;
 public class Alerta {
     public String tipo;
     public String usuario;
@@ -7,10 +6,8 @@ public class Alerta {
     public double longitud;
     public long timestamp;
 
-    // Firebase OBLIGA a tener un constructor vacío
     public Alerta() {
     }
-
     public Alerta(String tipo, String usuario, double latitud, double longitud, long timestamp) {
         this.tipo = tipo;
         this.usuario = usuario;
